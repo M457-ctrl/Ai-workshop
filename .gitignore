@@ -1,0 +1,29 @@
+# IDE configs
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large dataset files
+*.csv
+*.xlsx
+*.xls
+
+# Compiled/dist
+.dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal notes
+VIVA_PREP_NOTES*
